@@ -11,6 +11,10 @@
 
 </div>
 
+<table>
+<tr>
+<td valign="top" width="62%">
+
 ```yaml
 name: Priyanshu Mandal
 role: QA Tester && Developer
@@ -20,6 +24,15 @@ focus: [manual testing, test-case design, functional, regression, smoke]
 also_builds: [Android, web, self-hosted infra, local LLMs]
 open_to: QA / manual testing roles · Mumbai on-site or remote · willing to relocate
 ```
+
+</td>
+<td valign="top" align="center" width="38%">
+
+<img src="coder-loop.gif" alt="Animated illustration of Priyanshu in a hoodie with Git and Linux logos, wearing headphones and using a smartphone" width="300" />
+
+</td>
+</tr>
+</table>
 
 ## `> achievements --verified`
 
