@@ -13,22 +13,22 @@
 
 <table>
 <tr>
-<td valign="top" width="62%">
+<td valign="top" width="58%">
 
 ```yaml
 name: Priyanshu Mandal
 role: QA Tester && Developer
 location: Mumbai, India
-education: B.Tech IT, Bharati Vidyapeeth (2024-2027) · CGPA 8.19
-focus: [manual testing, test-case design, functional, regression, smoke]
-also_builds: [Android, web, self-hosted infra, local LLMs]
-open_to: QA / manual testing roles · Mumbai on-site or remote · willing to relocate
+education: B.Tech IT (2024-2027) · CGPA 8.19
+focus: [manual, functional, regression, smoke]
+also_builds: [Android, web, infra, local LLMs]
+open_to: QA roles · Mumbai or remote · relocate OK
 ```
 
 </td>
-<td valign="top" align="center" width="38%">
+<td valign="top" align="center" width="42%">
 
-<img src="coder-loop.gif" alt="Animated illustration of Priyanshu in a hoodie with Git and Linux logos, wearing headphones and using a smartphone" width="300" />
+<img src="coder-loop.gif" alt="Animated illustration of Priyanshu in a hoodie with Git and Linux logos, wearing headphones and using a smartphone" width="250" />
 
 </td>
 </tr>
