@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-animated.gif" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai. Animated banner: leaning on a street light pole in a hoodie with a Git logo, headphones on, using a smartphone while leaves fly in the wind" width="100%" />
+<img src="banner-animated-v2.gif" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai. Animated banner: leaning on a street light pole in a hoodie with a Git logo, headphones on, using a smartphone while leaves fly in the wind" width="100%" />
 
 <br/>
 
