@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="banner-dark.jpg" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai" width="100%" />
+<table>
+<tr>
+<td valign="middle" width="72%"><img src="banner-dark.jpg" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai" width="100%" /></td>
+<td valign="middle" align="center" width="28%"><img src="coder-loop.gif" alt="Animated illustration of Priyanshu leaning on a street light pole in a hoodie with a Git logo, headphones on, using a smartphone while leaves fly in the wind" width="230" /></td>
+</tr>
+</table>
 
 <br/>
 
@@ -11,10 +16,6 @@
 
 </div>
 
-<table>
-<tr>
-<td valign="top" width="58%">
-
 ```yaml
 name: Priyanshu Mandal
 role: QA Tester && Developer
@@ -24,15 +25,6 @@ focus: [manual, functional, regression, smoke]
 also_builds: [Android, web, infra, local LLMs]
 open_to: QA roles · Mumbai or remote · relocate OK
 ```
-
-</td>
-<td valign="top" align="center" width="42%">
-
-<img src="coder-loop.gif" alt="Animated illustration of Priyanshu in a hoodie with Git and Linux logos, wearing headphones and using a smartphone" width="250" />
-
-</td>
-</tr>
-</table>
 
 ## `> achievements --verified`
 
