@@ -1,93 +1,79 @@
 <div align="center">
 
-<img src="banner.jpg" alt="Priyanshu Mandal, QA Tester and Developer in Mumbai. I build apps, then I try to break them." width="100%" />
+<img src="banner.jpg" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai" width="100%" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-areyypriyanshu.runs--on.dev-0d6a5f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://areyypriyanshu.runs-on.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Mandal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areyypriyanshu)
-[![X](https://img.shields.io/badge/X-@priyanshu__posts-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/priyanshu_posts)
-[![Instagram](https://img.shields.io/badge/Instagram-@areyy.priyanshu-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/areyy.priyanshu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-areyypriyanshu.runs--on.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf)](https://areyypriyanshu.runs-on.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=2dd4bf)](https://www.linkedin.com/in/areyypriyanshu)
+[![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=2dd4bf)](https://x.com/priyanshu_posts)
+[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=2dd4bf)](https://instagram.com/areyy.priyanshu)
 
 </div>
 
-Manual QA tester who ships the products he tests. I design test cases, run functional and regression testing, and verify every case by hand, backed by Android and web products I built myself. B.Tech IT, Bharati Vidyapeeth, graduating 2027. Open to QA / manual testing roles, Mumbai on-site or remote, willing to relocate.
-
-## 🏆 Highlights
-
-| | |
-|---|---|
-| 🚀 **2 live products** | [TrackMyXpense](https://www.trackmyxpense.in) and [Routeen](https://planmytrip.dpdns.org), both in real use |
-| 🧪 **886 tests, 91.6% coverage** | Smart Print Network test suite, as reported in its repo README |
-| 🐛 **Real bugs, real reports** | Found and documented defects with reproduction steps, severity and retest, including a silent budget-reminder failure in my own app |
-| 🎓 **CGPA 8.19** | B.Tech IT, Bharati Vidyapeeth, Navi Mumbai |
-| 🗣️ **4 languages** | English, Hindi, Marathi, Bengali |
-
-## 🛠️ Featured work
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**TrackMyXpense**](https://github.com/areyypriyanshu/expense-tracker) · [live](https://www.trackmyxpense.in) | Android expense tracker that auto-logs UPI SMS transactions, OCR receipt scanning, real-time budget alerts | Kotlin, Jetpack Compose, Room, ML Kit |
-| [**Smart Print Network**](https://github.com/areyypriyanshu/smart-printing-network) | Compare nearby print shops by price, distance and queue, reserve and collect with a pickup code | React, FastAPI, PostgreSQL + PostGIS, Docker |
-| [**Routeen**](https://github.com/areyypriyanshu/plan-my-trip) · [live](https://planmytrip.dpdns.org) | AI travel planner with a multi-agent pipeline: stay, activities, budget, day-by-day itinerary | Flask, Gemini, Clerk, Cloudflare Pages, Render |
-| **CloudLearn** | E-learning platform with admin, instructor and student roles, self-hosted | Vanilla JS, Firebase Auth/Firestore/Storage, Nginx |
-
-Full case studies, including how each one was tested: **[areyypriyanshu.runs-on.dev](https://areyypriyanshu.runs-on.dev)**
-
-## 🔍 How I test
-
-```text
-Read the requirement  ->  design test cases (happy, edge, negative)
-        ->  test like a real user  ->  test like an adversary
-        ->  report with steps, expected vs actual, severity
-        ->  retest the fix  ->  regression pass before release
+```yaml
+name: Priyanshu Mandal
+role: QA Tester && Developer
+location: Mumbai, India
+education: B.Tech IT, Bharati Vidyapeeth (2024-2027) · CGPA 8.19
+focus: [manual testing, test-case design, functional, regression, smoke]
+also_builds: [Android, web, self-hosted infra, local LLMs]
+open_to: QA / manual testing roles · Mumbai on-site or remote · willing to relocate
 ```
 
-I use AI agents to widen coverage, then verify every case by hand.
+## `> achievements --verified`
 
-## 💻 Tech stack
+| Metric | Value |
+|---|---|
+| 🚀 Live products | **2** — [TrackMyXpense](https://www.trackmyxpense.in), [Routeen](https://planmytrip.dpdns.org) |
+| 🧪 Test suite | **886 tests · 91.6% coverage** (Smart Print Network, per repo README) |
+| 🐛 Defects | Real bug reports with steps, expected vs actual, severity, retest |
+| 🎓 Academics | CGPA **8.19** · Diploma in IT 71.56% |
+| 🗣️ Languages | English · Hindi · Marathi · Bengali |
 
-**Testing**
+## `> projects --featured`
 
-![Manual Testing](https://img.shields.io/badge/Manual_Testing-0d6a5f?style=flat-square)
-![Test Case Design](https://img.shields.io/badge/Test_Case_Design-0d6a5f?style=flat-square)
-![Regression](https://img.shields.io/badge/Regression_Testing-0d6a5f?style=flat-square)
-![Functional](https://img.shields.io/badge/Functional_Testing-0d6a5f?style=flat-square)
-![Smoke](https://img.shields.io/badge/Smoke_Testing-0d6a5f?style=flat-square)
-![STLC / SDLC](https://img.shields.io/badge/STLC_/_SDLC-0d6a5f?style=flat-square)
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **TrackMyXpense** | Auto-logs UPI SMS transactions, OCR receipts, budget alerts | Kotlin · Compose · Room · ML Kit | [live](https://www.trackmyxpense.in) · [code](https://github.com/areyypriyanshu/expense-tracker) |
+| **Smart Print Network** | Compare print shops by price/distance/queue, pickup-code collection | React · FastAPI · PostGIS · Docker | [code](https://github.com/areyypriyanshu/smart-printing-network) |
+| **Routeen** | AI travel planner, multi-agent pipeline, honest budget checks | Flask · Gemini · Clerk · Render | [live](https://planmytrip.dpdns.org) · [code](https://github.com/areyypriyanshu/plan-my-trip) |
+| **CloudLearn** | E-learning with admin/instructor/student RBAC, self-hosted | Vanilla JS · Firebase · Nginx | demo on request |
 
-**Languages**
+Case studies with testing notes for each: **[areyypriyanshu.runs-on.dev](https://areyypriyanshu.runs-on.dev)**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+## `> how_i_test.sh`
 
-**Build**
+```bash
+read_requirement
+design_test_cases --happy --edge --negative
+test_like_a_user        # real flows, real devices
+test_like_an_adversary  # break it before users do
+report_bug --steps --expected --actual --severity
+retest_fix && run_regression
+# AI agents widen coverage. Every case verified by hand.
+```
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Tools & infra**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI/CD-0d6a5f?style=flat-square)
-
-## 📊 GitHub activity
+## `> stack --all`
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=areyypriyanshu&show_icons=true&hide_border=true&title_color=0d6a5f&icon_color=0d6a5f&text_color=33403b&bg_color=00000000" alt="Priyanshu Mandal GitHub stats" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=areyypriyanshu&layout=compact&hide_border=true&title_color=0d6a5f&text_color=33403b&bg_color=00000000" alt="Most used languages" />
+<img src="https://skillicons.dev/icons?i=java,kotlin,js,html,css,react,nodejs,firebase,git,github,docker,linux,nginx&theme=dark&perline=13" alt="Tech stack icons" />
+
+</div>
+
+**Testing:** Manual Testing · Test Case Design · Functional · Regression · Smoke · STLC/SDLC · Requirement Analysis
+**Languages:** Java · Kotlin · JavaScript · C/C++
+**Build:** React · Node.js · HTML/CSS · Jetpack Compose · Firebase (Firestore/Auth/Storage)
+**Infra:** Git/GitHub · Docker · CI/CD · Linux · Nginx · MVVM · OOP · DSA
+
+## `> stats`
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=areyypriyanshu&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=areyypriyanshu&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="Top languages" height="165" />
+<img src="https://streak-stats.demolab.com/?user=areyypriyanshu&hide_border=true&theme=tokyonight&background=0d1117" alt="GitHub streak" height="165" />
 
 </div>
 
@@ -95,8 +81,8 @@ I use AI agents to widen coverage, then verify every case by hand.
 
 <div align="center">
 
-**Found a bug in any of my projects?** [Report it](https://areyypriyanshu.runs-on.dev) — I read every one.
+`$ echo "Found a bug in my work? Report it — I read every one."`
 
-<sub>Banner artwork from the Indian halftone series by Dev Sethi.</sub>
+**[areyypriyanshu.runs-on.dev](https://areyypriyanshu.runs-on.dev)**
 
 </div>
