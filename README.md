@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.jpg" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai" width="100%" />
+<img src="banner-dark.jpg" alt="Priyanshu Mandal, QA Tester and Developer, Mumbai" width="100%" />
 
 <br/>
 
@@ -62,9 +62,9 @@ retest_fix && run_regression
 
 </div>
 
-**Testing:** Manual Testing · Test Case Design · Functional · Regression · Smoke · STLC/SDLC · Requirement Analysis
-**Languages:** Java · Kotlin · JavaScript · C/C++
-**Build:** React · Node.js · HTML/CSS · Jetpack Compose · Firebase (Firestore/Auth/Storage)
+**Testing:** Manual Testing · Test Case Design · Functional · Regression · Smoke · STLC/SDLC · Requirement Analysis<br/>
+**Languages:** Java · Kotlin · JavaScript · C/C++<br/>
+**Build:** React · Node.js · HTML/CSS · Jetpack Compose · Firebase (Firestore/Auth/Storage)<br/>
 **Infra:** Git/GitHub · Docker · CI/CD · Linux · Nginx · MVVM · OOP · DSA
 
 ## `> stats`
